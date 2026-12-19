@@ -1,6 +1,9 @@
 # kandilli
 A program for fetching Kandilli Rasathanesi
 
+! Unofficial and has no affiliation with Kandilli.
+! Please do not poll the server aggressively. Once every few minutes is more than enough, as the data is updated at a low frequency.
+
 Install:
 "sudo install -m 755 kandilli /usr/local/bin"
 
